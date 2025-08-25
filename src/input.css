@@ -1,0 +1,13 @@
+@import "tailwindcss";
+.container {
+    width: 1366px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 113px;
+    padding-right: 113px;
+    background-color: aliceblue;
+}
+
+.a {
+    cursor: pointer;
+}
